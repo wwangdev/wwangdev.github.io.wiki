@@ -15,7 +15,9 @@ It has been five days since my first blog and study plan. I had a good Lunar New
 	* Reading 鸟哥的Linux私房菜,
 	* Reading Java 程序设计 before sleeping, and
 	* Leaning HTML on w3schools. 
+
 ---
+
 ## Next Plan
 Keep on going with the study plan.
 
