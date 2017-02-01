@@ -12,7 +12,6 @@
 ## Need to Know
 
 * $ -- User, # -- root.
-* After ##: annotation.
 * Linux is Case Sensitive!
 * /etc/: system/software configuration files.
 * All system commands are files in /usr/bin/.
