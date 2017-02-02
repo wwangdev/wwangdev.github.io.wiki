@@ -46,7 +46,8 @@
 * **ls**: list files.
 	* -a: show hidden files (begun with .)
 	* -F: show file types (/,*,@)
-	* -l: show property: rw, links, owner, group, size, last modified date, last modified time, file name
+	* -l: show property: rwx, links, owner, group, size, last modified date, last modified time, file name
+        * -ld: show property of a folder.
 	* +directory: list files in the directory
 * **pwd**: current work directory.
 * **vdir**: ls -l.
