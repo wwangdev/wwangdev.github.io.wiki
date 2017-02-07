@@ -6,4 +6,4 @@
 
 * [File Management](https://github.com/wwangdev/wwangdev.github.io/wiki/Shell-Basic-Command----File-Management)
 
-* [Others](https://github.com/wwangdev/wwangdev.github.io/wiki/Others_
+* [Others](https://github.com/wwangdev/wwangdev.github.io/wiki/Others)
