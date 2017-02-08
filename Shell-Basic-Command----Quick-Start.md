@@ -6,8 +6,7 @@
 * **Ctrl+Alt+F7**: switch to Desktop.
 * **tab**: auto-completion.
 * **tab tab**: list all options for completion.
-* 
-* 
+* **Ctrl+u**: delete current command line
 
 ## Need to Know
 
